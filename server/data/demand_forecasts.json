@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "item_sku": "PLC-1001",
+    "item_name": "PLC Control Module",
+    "current_demand": 300,
+    "forecasted_demand": 455,
+    "trend": "increasing",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "2",
+    "item_sku": "SNS-2201",
+    "item_name": "Industrial Temperature Sensor",
+    "current_demand": 150,
+    "forecasted_demand": 152,
+    "trend": "stable",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "3",
+    "item_sku": "SNS-2203",
+    "item_name": "Industrial Pressure Transducer",
+    "current_demand": 500,
+    "forecasted_demand": 625,
+    "trend": "increasing",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "4",
+    "item_sku": "MTR-3302",
+    "item_name": "High Torque Servo Motor",
+    "current_demand": 50,
+    "forecasted_demand": 36,
+    "trend": "decreasing",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "5",
+    "item_sku": "PWR-5503",
+    "item_name": "24V DIN Rail Power Supply",
+    "current_demand": 260,
+    "forecasted_demand": 390,
+    "trend": "increasing",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "6",
+    "item_sku": "DRV-4405",
+    "item_name": "H-Bridge Drive Controller",
+    "current_demand": 120,
+    "forecasted_demand": 122,
+    "trend": "stable",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "7",
+    "item_sku": "MCU-4402",
+    "item_name": "ARM-Based Edge Controller",
+    "current_demand": 250,
+    "forecasted_demand": 310,
+    "trend": "increasing",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "8",
+    "item_sku": "SNS-2206",
+    "item_name": "3-Axis Vibration Sensor",
+    "current_demand": 180,
+    "forecasted_demand": 181,
+    "trend": "stable",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "9",
+    "item_sku": "MCH-6603",
+    "item_name": "Industrial Drive Pulley",
+    "current_demand": 95,
+    "forecasted_demand": 82,
+    "trend": "decreasing",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "10",
+    "item_sku": "PWR-5508",
+    "item_name": "Battery Backup Supply Module",
+    "current_demand": 110,
+    "forecasted_demand": 175,
+    "trend": "increasing",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "11",
+    "item_sku": "MTR-3304",
+    "item_name": "NEMA 23 Stepper Motor",
+    "current_demand": 75,
+    "forecasted_demand": 78,
+    "trend": "stable",
+    "period": "Next 30 days"
+  },
+  {
+    "id": "12",
+    "item_sku": "CTRL-1003",
+    "item_name": "Machine Interface Control Board",
+    "current_demand": 210,
+    "forecasted_demand": 290,
+    "trend": "increasing",
+    "period": "Next 30 days"
+  }
+]
